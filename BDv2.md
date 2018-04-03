@@ -35,7 +35,7 @@ Installing it is not required, and the same thing can be done with the Command P
 
    ![](https://i.imgur.com/lFaM1gx.png)
 
-7. Now you will compile the repository inside a Command Promopt by typing the command `npm install`. Press enter and wait for a good while, until the process is complete
+7. Now you will compile the repository inside a Command Prompt by typing the command `npm install`. Press enter and wait for a good while, until the process is complete
 
    ![](https://i.imgur.com/CQkjUYr.png)
 
@@ -77,6 +77,10 @@ If your Discord client recieves updates and breaks BDv2. Go back and re-do step 
 
 #### HOW TO KEEP BDV2 UP TO DATE?
 This development build does not update automatically. To manually update to the newest build, go back to step 4 - 9!
+
+## Credits
+
+Thanks to [.intrnl](https://github.com/intrnl) for helping me through the installation process of this documentation!
 
 ## License
 
