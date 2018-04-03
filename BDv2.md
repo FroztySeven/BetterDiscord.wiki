@@ -41,7 +41,7 @@ Installing it is not required, and the same thing can be done with the Command P
 
 8. Continue with command 
 
-`xcopy /y /s "other\node-sass bindings\*" "node_modules\node-sass\vendor"` and it should copy 3 files.
+   `xcopy /y /s "other\node-sass bindings\*" "node_modules\node-sass\vendor"` and it should copy 3 files.
 
    ![](https://i.imgur.com/iqbm0Db.png)
 
