@@ -18,11 +18,11 @@
 
    ![](https://i.imgur.com/iKqWCeL.png)
 
-4. After the process is complete, the repository should now automaticly be selected (on your left side)
+4. After the process is complete, the repository should now automatically be selected (on your left side)
 
    ![](https://i.imgur.com/h2qeNA3.png)
 
-5. Make sure you are set to the required or recommended branch before doing anything else. In this case for installing BDv2, you want to stay on the master branch. (Switching branches will automaticly download and replace everything inside your local repository location on your hard drive)
+5. Make sure you are set to the required or recommended branch before doing anything else. In this case for installing BDv2, you want to stay on the master branch. (Switching branches will automatically download and replace everything inside your local repository location on your hard drive)
 
    ![](https://i.imgur.com/nt1yoBc.png)
 
